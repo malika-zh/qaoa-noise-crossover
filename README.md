@@ -37,6 +37,7 @@ Density-matrix diagnostic study of **noisy QAOA** on **Max-Cut**, quantifying wh
 
 ## Repository Layout
 
+```text
 qaoa-noise-crossover/
 ├── src/
 │   ├── graph_maxcut.py       # Graph generation, exact Max-Cut, greedy baseline
@@ -53,14 +54,17 @@ qaoa-noise-crossover/
 ├── crossover_summary_n6.csv
 ├── crossover_plot_n5.png
 └── crossover_plot_n6.png
+```
 
 ## Reproducibility
 
+```bash
 python -m pip install numpy scipy pandas matplotlib pytest
 python -m pytest -q
 python scripts/check_purity_p1.py
 python scripts/run_scan_n6.py
 python scripts/plot_crossover.py
+```
 
 ## Scope & Limitations
 
